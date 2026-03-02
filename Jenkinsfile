@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         AWS_REGION = 'ap-south-2'
-        ECR_REPO = '672897707467.dkr.ecr.ap-south-1.amazonaws.com/backend-app'
+        ECR_REPO = '672897707467.dkr.ecr.ap-south-2.amazonaws.com/backend-app'
         IMAGE_TAG = 'latest'
     }
 
